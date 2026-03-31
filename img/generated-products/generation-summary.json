@@ -1,0 +1,64 @@
+[
+  {
+    "domain": "bururan.co",
+    "domain_name": "bururan",
+    "color": "a855f7",
+    "images": [
+      "hero-bottle",
+      "lifestyle",
+      "capsules"
+    ],
+    "path": "site/assets/img/generated-products/bururan"
+  },
+  {
+    "domain": "calmano.co",
+    "domain_name": "calmano",
+    "color": "3b82f6",
+    "images": [
+      "hero-bottle",
+      "lifestyle",
+      "capsules"
+    ],
+    "path": "site/assets/img/generated-products/calmano"
+  },
+  {
+    "domain": "gialuron.com",
+    "domain_name": "gialuronm",
+    "color": "10b981",
+    "images": [
+      "capsules"
+    ],
+    "path": "site/assets/img/generated-products/gialuronm"
+  },
+  {
+    "domain": "papayacleanse.co",
+    "domain_name": "papayacleanse",
+    "color": "f59e0b",
+    "images": [
+      "hero-bottle",
+      "lifestyle",
+      "capsules"
+    ],
+    "path": "site/assets/img/generated-products/papayacleanse"
+  },
+  {
+    "domain": "selesana.com",
+    "domain_name": "selesanam",
+    "color": "6366f1",
+    "images": [
+      "hero-bottle",
+      "lifestyle",
+      "capsules"
+    ],
+    "path": "site/assets/img/generated-products/selesanam"
+  },
+  {
+    "domain": "vitofina.co",
+    "domain_name": "vitofina",
+    "color": "f59e0b",
+    "images": [
+      "capsules"
+    ],
+    "path": "site/assets/img/generated-products/vitofina"
+  }
+]
